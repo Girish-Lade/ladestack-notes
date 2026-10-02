@@ -175,3 +175,6 @@ This is currently a solo founder build. Phase 2 will open issues for community c
 ## License
 
 MIT © [Girish Lade](https://github.com/Girish-Lade) · [LadeStack](https://ladestack.in)
+---
+
+Built by [Girish Lade](https://github.com/girishlade111) · [LadeStack](https://ladestack.in)
